@@ -1,4 +1,12 @@
-# Heart Rate Detection Using Eye Region and rPPG
+# Heart Rate Detection Using Eye Region 
+
+# Output
+
+
+<p align="center">
+  <img src="output.png" width="900">
+</p>
+
 
 A real-time heart rate detection system that estimates heart rate (BPM) using remote photoplethysmography (rPPG) from the eye region. The system uses OpenCV for face and eye detection, signal processing techniques for BPM estimation, and a Flask-based web dashboard for visualization.
 
