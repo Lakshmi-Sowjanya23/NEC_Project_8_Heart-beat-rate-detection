@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Heart Rate Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <h1>HEART RATE DETECTION</h1>
+
+    <div class="container">
+
+        <div class="video-section">
+
+            <img
+                src="{{ url_for('video_feed') }}"
+                class="video-feed">
+
+        </div>
+
+        <div class="info-section">
+
+            <div class="card">
+                <h2>Status</h2>
+                <p id="status">
+                    Calculating...
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Accuracy</h2>
+                <p id="accuracy">
+                    0%
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Frequency</h2>
+                <p id="frequency">
+                    0 Hz
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>BPM</h2>
+                <p id="bpm">
+                    0
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="graph-section">
+
+        <h2>
+            Live BPM Graph
+        </h2>
+
+        <canvas id="bpmChart">
+
+        </canvas>
+
+    </div>
+
+    <script
+        src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+body{
+    margin:0;
+    padding:0;
+    background:#0f172a;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+h1{
+    text-align:center;
+    padding:20px;
+    color:#38bdf8;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:25px;
+    margin:20px;
+}
+
+.video-section{
+    background:#1e293b;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+.video-feed{
+    width:700px;
+    border-radius:10px;
+}
+
+.info-section{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.card{
+    background:#1e293b;
+    width:170px;
+    height:72px;
+    padding:10px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.card h2{
+    color:#38bdf8;
+    margin:0;
+    font-size:18px;
+}
+
+.card p{
+    margin-top:8px;
+    margin-bottom:0;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.graph-section{
+    width:900px;              /* Same width as webcam + result cards */
+    margin:30px auto;
+    background:#1e293b;       /* Blue background box */
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+.graph-section h2{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+canvas{
+    background:white;         /* White graph background */
+    border-radius:10px;
+    max-height:250px;
+}
